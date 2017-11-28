@@ -8,7 +8,7 @@ Wondering, why is marijuana banned in other states when it's that much beneficia
 
 One of the states, where dealing with medical marijuana isn't illegal is California. However, obtaining MMJ infused products isn't that simple. You'll have to go through several procedures to consume MMJ products.
 
-You're first required to get a written prescription form from your [medical marijuana doctor](http://www.weedinsf.com/doctors). You'll be provided with one after examining your medical condition. Next is to take that form to your state health department and get it verified to obtain your MMJ card. For this, you'll have to make sure that your illness or disease makes you eligible to consume medical marijuana. Obtaining your medical marijuana card is important, which will help you buy MMJ infused products.
+You're first required to get a written prescription form from your [**medical marijuana doctor**](http://www.weedinsf.com/doctors). You'll be provided with one after examining your medical condition. Next is to take that form to your state health department and get it verified to obtain your MMJ card. For this, you'll have to make sure that your illness or disease makes you eligible to consume medical marijuana. Obtaining your medical marijuana card is important, which will help you buy MMJ infused products.
 
 Once you get the MMJ card, next is to find an ethical and legal MMJ center. This may sound a simple task, but don't make any mistake considering it a simple task. There are many establishments out there that indeed sell MMJ infused products illegally. Thus, you've to be sure that you're dealing with an authorized establishment.
 
