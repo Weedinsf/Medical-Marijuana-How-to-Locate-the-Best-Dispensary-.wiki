@@ -3,7 +3,7 @@ While dealing with medical marijuana is now legal in 29 states across the nation
 In this 21st century, it's not a hidden fact that the genuine use of medical marijuana can save lives. The amazing healing properties of marijuana leaves can indeed alleviate the symptoms of several severe illnesses or diseases that are otherwise almost incurable even with regular medication.
 
 Wondering, why is marijuana banned in other states when it's that much beneficial for the mankind? Well, the obvious reason is Tetrahydrocannabinol, short for THC, which is actually psychoactive in nature. Earlier drug addicts used to take marijuana only to alter their senses, hence many state governments had to put a ban on it. However, don't just overlook the fact that it is THC only that is helping patients alleviate their medical conditions. Besides several studies and reports, there are patients, who claimed to be treated only with the prescribed amount of medical marijuana.
-![](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjcx-PC9-DXAhUBuY8KHfCFAtsQjRwIBw&url=http%3A%2F%2Fstonerthings.com%2Fmmj-farmers-market-opens-seattle%2F&psig=AOvVaw3s34lK3A-4--8_ykgDltuD&ust=1511946968628213)
+![medical marijuana doctor](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj44sCQ-ODXAhVKqo8KHS5pDdYQjRwIBw&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F372109987952510330%2F&psig=AOvVaw093fVw4eRahc_n3soBOB61&ust=1511947117531405)
 
 One of the states, where dealing with medical marijuana isn't illegal is California. However, obtaining MMJ infused products isn't that simple. You'll have to go through several procedures to consume MMJ products.
 
